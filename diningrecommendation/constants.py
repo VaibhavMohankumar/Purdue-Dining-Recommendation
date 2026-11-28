@@ -63,3 +63,13 @@ ALLERGEN_COLUMNS = ["Gluten", "Sesame", "Soy", "Wheat", "Milk", "Eggs", "Coconut
 NUTRITION_COLUMNS = ['Calories-value', 'Calories from fat-value', 'Total fat-value', 'Saturated fat-value', 'Cholesterol-value',
              'Sodium-value', 'Total Carbohydrate-value', 'Sugar-value', 'Added Sugar-value', 'Dietary Fiber-value',
              'Protein-value', 'Calcium-value', 'Iron-value']
+CUSTOM_ITEM_COLUMNS = [
+    "station_name",
+    "item_name",
+    "item_id",
+    "Serving Size-value",
+    *NUTRITION_COLUMNS,
+    *[f"{name}-value" for name in ALLERGEN_COLUMNS],
+    "Vegetarian-value",
+    "Vegan-value"
+]

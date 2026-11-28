@@ -99,7 +99,8 @@ def save_custom_item(df, item_names, meal_name):
             all_components_have_trait = custom_meal_list[column].notna().all()
             custom_meal[column] = "Preference" if all_components_have_trait else None
 
-    pd.DataFrame([custom_meal]).to_csv("custom_items.csv", mode="a", index=True, header=False)
+    custom_row = pd.DataFrame([custom_meal]).reindex(columns=constants.CUSTOM_ITEM_COLUMNS)
+    custom_row.to_csv("custom_items.csv", mode="a", index=True, header=False)
 
 
 def _item_loader(menu_data):
