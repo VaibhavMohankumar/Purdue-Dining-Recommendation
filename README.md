@@ -62,7 +62,7 @@ pip is included with most modern Python installations.
 ### 1. Clone the Repository
 
 ```bash
-git clone <https://github.com/VaibhavMohankumar/Purdue-Dining-Recommendation.git>
+git clone https://github.com/VaibhavMohankumar/Purdue-Dining-Recommendation.git
 cd Purdue-Dining-Recommendation
 ```
 
@@ -82,7 +82,7 @@ On Windows:
 ### 3. Install Dependencies
 
 ```bash
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 
 ### 4. Run the Application
