@@ -159,7 +159,6 @@ def parse_custom_data(original: pd.DataFrame, custom: pd.DataFrame):
         }
 
         missing_ids = component_ids - original_ids
-        print(row["item_name"], "missing component IDs:", missing_ids)
 
         if not missing_ids:
             available_rows.append(row)
