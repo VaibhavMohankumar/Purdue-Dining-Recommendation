@@ -163,7 +163,7 @@ The exact menu items and recommendations change because the application uses liv
 
 ## Demo
 
-[Watch the project walkthrough](<link>)
+[Watch the project walkthrough](<https://youtu.be/6_WYeSinYi0>)
 
 The walkthrough demonstrates:
 

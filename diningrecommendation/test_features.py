@@ -56,7 +56,7 @@ def test_get_json_returns_DiningException():
 def menu_dataframe():
     data = dl.get_json(
         location="Ford",
-        menu_date=datetime.now().date(),
+        menu_date=date(2026, 10, 29),
     )
 
     df = dl.parse_data(data)
